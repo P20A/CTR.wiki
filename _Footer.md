@@ -1,10 +1,12 @@
+
+
 ---
 
 <div align="center">
 
 **CTR — CPU & GPU Temperature Monitor**
 
-<img src="https://parsa20ataei.ir/images/logo.png" width="90" alt="Parsa Ataei Logo">
+<img width="353" height="353" alt="Parsa Ataei Logo" src="https://github.com/user-attachments/assets/468c4d93-31d1-406d-9564-38979f9c7cee" />
 
 Designed and developed with precision.
 
